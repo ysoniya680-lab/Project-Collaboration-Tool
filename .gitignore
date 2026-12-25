@@ -1,0 +1,38 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+# Local project data
+backend/.apnaGit/
+backend/commit.json
+backend/kiet.txt
+
+# AWS private keys
+*.pem
+*.ppk
+
+# Local project data
+backend/.apnaGit/
+backend/commit.json
+backend/kiet.txt
